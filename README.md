@@ -10,7 +10,7 @@ Pfade nie umbenennen. Neue Rechtstexte unter `knoxxfit/knoxx-apps/` ablegen.
 | Seite | Eingetragen bei |
 |---|---|
 | knoxxfit/datenschutz.html | Google Play (KnoxxFit), Health Connect (App) |
-| knoxxfit/knoxx-apps/datenschutz.html, nutzungsbedingungen.html | Google OAuth (knoxx-social-coach), Discord-Plugin |
+| knoxxfit/knoxx-apps/datenschutz.html, nutzungsbedingungen.html | Knoxx Socials (früher Social Coach; Google-OAuth-Projekt heißt weiter knoxx-social-coach), Discord-Plugin |
 | knoxxfit/knoxx-apps/twitch-datenschutz.html, twitch-nutzungsbedingungen.html | Twitch: KnoxxLists+, KnoxxClocks, KnoxxCurrentSong |
 
 Seit 10.12.2026 ist `arcknoxx/knoxxfit` privat und hat keine Pages mehr: Dieses Repo ist die einzige Quelle für alle Rechtstexte.
