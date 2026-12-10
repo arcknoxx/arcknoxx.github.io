@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knoxx Apps – Datenschutzerklärung</title>
+<style>
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px;color:#18262B;background:#fff}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px}
+h2{font-size:20px;margin:28px 0 6px}
+.blank{background:#FFF3C4;padding:0 4px}
+a{color:#0E8A47}
+</style>
+</head>
+<body>
+<h1 id="knoxx-apps--datenschutzerklärung--privacy-policy">Knoxx Apps –
+Datenschutzerklärung / Privacy Policy</h1>
+<p>Stand: 10. Dezember 2026 · Anbieter: Knoxx Apps (Albert Knorr)</p>
+<p><strong>Kurz:</strong> Die Knoxx-Plugins für Claude (Knoxx Social
+Coach, Knoxx Discord) laufen vollständig auf deinem eigenen Computer.
+Knoxx Apps betreibt keinen Server und erhält keine deiner Daten.</p>
+<h2 id="welche-daten-verarbeitet-werden">Welche Daten verarbeitet
+werden</h2>
+<ul>
+<li>Wenn du dich mit TikTok, Instagram, YouTube oder Twitch verbindest,
+ruft das Plugin über die offiziellen Schnittstellen nur Daten
+<strong>deines eigenen Kontos</strong> ab (z. B. Profil, Follower-Zahl,
+Videos und deren Aufrufe, Likes, Kommentare, Shares).</li>
+<li>Zugangs-Token und abgerufene Statistiken werden ausschließlich lokal
+auf deinem Computer gespeichert (Ordner
+<code>~/.knoxx-social/</code>).</li>
+<li>Die Daten werden an Claude (Anthropic) übergeben, damit Claude dich
+beraten kann. Dafür gelten die Datenschutzbestimmungen von
+Anthropic.</li>
+<li>Es gibt keine Weitergabe an Knoxx Apps oder Dritte, keine Werbung,
+kein Tracking, keinen Verkauf von Daten.</li>
+</ul>
+<h2 id="youtube--google">YouTube / Google</h2>
+<ul>
+<li>Mit Login nutzt das Plugin YouTube Data API v3 und YouTube Analytics
+API über dein eigenes Google-Cloud-Projekt. Es liest Kanal-, Video-,
+Kommentar-, Playlist- und Statistikdaten deines Kanals und ändert Titel,
+Beschreibungen, Tags, Thumbnails, Banner, Playlists, Kommentar-Antworten
+oder lädt Videos hoch, <strong>nur nach deiner ausdrücklichen
+Zustimmung</strong> im Chat.</li>
+<li>Das Plugin nutzt die YouTube API Services; es gelten die
+YouTube-Nutzungsbedingungen (<a
+href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>)
+und die Google-Datenschutzerklärung (<a
+href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</li>
+<li>Die Nutzung und Übertragung von Informationen aus Google-APIs hält
+sich an die Google API Services User Data Policy (<a
+href="https://developers.google.com/terms/api-services-user-data-policy">https://developers.google.com/terms/api-services-user-data-policy</a>),
+einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited
+Use). Die Daten werden nur genutzt, um dir im Chat Analysen und
+Verbesserungen zu liefern, nicht für Werbung und nicht zum Trainieren
+allgemeiner KI-Modelle durch Knoxx Apps.</li>
+<li>Zugang entziehen: <code>youtube_logout</code> im Plugin oder <a
+href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>
+(Google-Sicherheitseinstellungen). Lokale Daten liegen in
+<code>~/.knoxx-social/youtube/</code>.</li>
+</ul>
+<h2 id="knoxx-discord">Knoxx Discord</h2>
+<ul>
+<li>Dein Discord-Bot-Token wird im Schlüsselspeicher von Claude abgelegt
+(oder in einer Datei in deinem Benutzerordner, wenn du es so einrichtest).
+Er wird nur an Discord gesendet.</li>
+<li>Das Plugin liest über die offizielle Discord-API den Aufbau deiner
+Server (Name, Rollen, Kanäle, Rechte, AutoMod, Mitgliederzahl) und, wenn du
+es nutzt, die letzten Nachrichten des Bots in einem Kanal. Mitgliederlisten
+oder private Nachrichten werden nicht gespeichert.</li>
+<li>Backups des Server-Aufbaus und die Liste der Benachrichtigungen (Feeds)
+liegen nur lokal im Datenordner des Plugins auf deinem Computer.</li>
+<li>Für Benachrichtigungen ruft das Plugin öffentliche Feeds von YouTube und
+Webseiten ab und, wenn du Twitch einrichtest, die Twitch-API mit deinen
+eigenen App-Daten.</li>
+</ul>
+<h2 id="löschen">Löschen</h2>
+<ul>
+<li>Abmelden im Plugin (z. B. <code>tiktok_logout</code>) löscht den
+lokalen Token. Den Ordner <code>~/.knoxx-social/</code> kannst du
+jederzeit löschen.</li>
+<li>Den Zugriff entziehst du zusätzlich in den App-Einstellungen der
+Plattform (z. B. TikTok: Einstellungen &gt; Sicherheit &gt; Apps und
+Dienste).</li>
+<li>Knoxx Discord: Backups und Feeds löschst du mit dem Datenordner des
+Plugins; den Bot entfernst du in Discord über Servereinstellungen &gt;
+Integrationen.</li>
+</ul>
+<h2 id="kontakt">Kontakt</h2>
+<p>Fragen per E-Mail: <a href="mailto:arcknoxx@gmail.com">arcknoxx@gmail.com</a></p>
+<hr />
+<p><em>English:</em> Knoxx Apps plugins run entirely on your own
+computer. Knoxx Apps runs no server and receives none of your data. With
+your consent, the plugin reads data of your own account via the
+platforms' official APIs, stores tokens and statistics only locally
+(<code>~/.knoxx-social/</code>) and passes them to Claude (Anthropic) to
+give you advice. No sharing with Knoxx Apps or third parties, no ads, no
+tracking. Log out or delete the folder at any time; revoke access in the
+platform's settings. YouTube: the plugin uses YouTube API Services
+(YouTube Terms of Service and Google Privacy Policy apply); use of
+information received from Google APIs adheres to the Google API Services
+User Data Policy, including the Limited Use requirements. Changes to
+your channel happen only after your explicit OK. Revoke at <a
+href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
+Knoxx Discord: your bot token stays in Claude's secure storage and is
+only sent to Discord; server structure backups and feed lists are stored
+only locally.</p>
+</body>
+</html>

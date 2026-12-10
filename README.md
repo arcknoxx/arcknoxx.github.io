@@ -1,0 +1,14 @@
+# Knoxx Apps – Rechtstexte
+
+Öffentliche Datenschutz- und Nutzungsseiten der Knoxx-Apps, ausgeliefert über GitHub Pages unter https://arcknoxx.github.io/.
+
+Die Dateien liegen absichtlich unter `knoxxfit/…`, damit die bei Google Play, Google, Twitch usw. eingetragenen Adressen
+(`https://arcknoxx.github.io/knoxxfit/...`) weiter funktionieren, auch wenn das Repo `arcknoxx/knoxxfit` privat ist.
+
+Pfade nie umbenennen. Neue Rechtstexte unter `knoxxfit/knoxx-apps/` ablegen.
+
+| Seite | Eingetragen bei |
+|---|---|
+| knoxxfit/datenschutz.html | Google Play (KnoxxFit), Health Connect (App) |
+| knoxxfit/knoxx-apps/datenschutz.html, nutzungsbedingungen.html | Google OAuth (knoxx-social-coach), Discord-Plugin |
+| knoxxfit/knoxx-apps/twitch-datenschutz.html, twitch-nutzungsbedingungen.html | Twitch: KnoxxLists+, KnoxxClocks, KnoxxCurrentSong |

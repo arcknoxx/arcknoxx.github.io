@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knoxx Twitch Extensions – Datenschutz / Privacy Policy</title>
+<style>
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px;color:#18262B;background:#fff}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px}
+h2{font-size:20px;margin:28px 0 6px}
+a{color:#0E8A47}
+nav a{margin-right:12px}
+</style>
+</head>
+<body>
+<nav><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+
+<h1 id="de">Knoxx Twitch-Erweiterungen – Datenschutzhinweis</h1>
+<p>Stand: 10. Dezember 2026 · Gilt für <strong>KnoxxLists+</strong>, <strong>KnoxxClocks</strong> und <strong>KnoxxCurrentSong</strong> (Web und Twitch-App auf iOS/Android) · Verantwortlich: Knoxx Apps (Albert Knorr), <a href="mailto:arcknoxx@gmail.com">arcknoxx@gmail.com</a></p>
+
+<p><strong>Kurz:</strong> Die Erweiterungen zeigen Listen, Timer und den aktuellen Song eines Streamers. Sie fragen <strong>nicht</strong> nach deiner Twitch-Identität, nutzen <strong>kein Tracking, keine Analyse-Tools, keine Werbung</strong> und verkaufen keine Daten.</p>
+
+<h2>Wenn du zuschaust</h2>
+<ul>
+<li>Twitch gibt jeder Erweiterung eine zufällige, anonyme Kennung (opaque ID). Wir speichern sie nicht und fragen nicht nach deinem Namen.</li>
+<li>Wenn du im Panel Bits einsetzt, zeigt Twitch uns deinen Anzeigenamen und die Bits-Menge. Der Name erscheint kurz als Ereignis (z. B. „+1 Min · Name“) im Panel und im Bedienfenster des Streamers.</li>
+<li>Folgst du dem Kanal, abonnierst oder gibst Cheers, können dein Anzeigename und deine Twitch-Nutzer-ID über Twitch EventSub an unseren Server gehen und kurz im Panel angezeigt werden. Wir speichern sie nicht auf dem Server.</li>
+<li>In deinem Browser speichert das Panel nur, welche Liste oder welchen Reiter du zuletzt angesehen hast (lokaler Speicher, bleibt auf deinem Gerät).</li>
+<li>Song-Cover werden direkt vom Bilder-Server von Last.fm (Fastly) geladen. Dabei sieht dieser Dienst deine IP-Adresse.</li>
+</ul>
+
+<h2>Wenn du streamst (Bedienfenster)</h2>
+<ul>
+<li><strong>Listen, Timer, Designs, Einstellungen</strong> speichert Twitch im eigenen Konfigurationsdienst (Extension Configuration Service). Diese Daten sind für Zuschauer deines Panels sichtbar, so funktioniert das Panel.</li>
+<li><strong>Last.fm- oder ListenBrainz-Name</strong> (nur KnoxxCurrentSong/KnoxxLists+): wird in der Konfiguration gespeichert. Unser Server fragt damit bei Last.fm bzw. ListenBrainz den gerade gespielten Song ab.</li>
+<li><strong>Steam-API-Schlüssel</strong> (freiwillig, nur KnoxxLists+): wird an unseren Server geschickt und dort zu deinem Kanal gespeichert, damit Trophäenlisten vollständig sind. Er wird nie wieder angezeigt (nur die letzten 4 Zeichen) und lässt sich im Bedienfenster jederzeit löschen.</li>
+<li><strong>Discord-Knopf</strong> (freiwillig): Du trägst einen Einladungslink ein oder verbindest deinen Discord-Server. Beim Verbinden erstellt unser Discord-Bot eine dauerhafte Einladung für deinen Server. Das Ergebnis liegt höchstens 10 Minuten auf unserem Server, bis dein Bedienfenster es abholt.</li>
+<li><strong>Spielesuche und Trophäen</strong>: Suchbegriffe gehen über unseren Server an IGDB (Twitch) und Steam.</li>
+<li><strong>OBS-Ansicht</strong>: Die Adresse enthält deine Kanal-ID. Unser Server liest damit deine öffentliche Erweiterungs-Konfiguration bei Twitch.</li>
+</ul>
+
+<h2>Unser Server</h2>
+<p>Ein Cloudflare Worker (<code>knoxx-events.knoxxapps.workers.dev</code>) leitet Twitch-Ereignisse weiter und fragt die oben genannten Dienste ab. Cloudflare verarbeitet dabei technisch deine IP-Adresse und Anfragedaten (Cloudflare-Datenschutz: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>). Wir werten diese Daten nicht aus und legen keine Profile an.</p>
+
+<h2>Weitere Dienste</h2>
+<p>Es gelten jeweils deren eigene Datenschutzbestimmungen: Twitch (<a href="https://www.twitch.tv/p/legal/privacy-notice/">Datenschutz</a>), Last.fm, ListenBrainz (MetaBrainz), Steam (Valve), Discord, IGDB.</p>
+
+<h2>Rechtsgrundlage, Speicherdauer, Löschen</h2>
+<ul>
+<li>Wir verarbeiten Daten nur, damit die Erweiterung funktioniert (Art. 6 Abs. 1 lit. b und f DSGVO).</li>
+<li>Streamer: Erweiterung deinstallieren oder Listen löschen entfernt die Konfiguration bei Twitch. Steam-Schlüssel im Bedienfenster löschen oder uns schreiben.</li>
+<li>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Schreib dafür an <a href="mailto:arcknoxx@gmail.com">arcknoxx@gmail.com</a>.</li>
+<li>Die Erweiterungen richten sich nicht an Kinder unter 13 Jahren (Mindestalter von Twitch).</li>
+</ul>
+
+<hr>
+
+<h1 id="en">Knoxx Twitch Extensions – Privacy Policy</h1>
+<p>Last updated: December 10, 2026 · Applies to <strong>KnoxxLists+</strong>, <strong>KnoxxClocks</strong> and <strong>KnoxxCurrentSong</strong> (web and the Twitch mobile app on iOS/Android) · Controller: Knoxx Apps (Albert Knorr), <a href="mailto:arcknoxx@gmail.com">arcknoxx@gmail.com</a></p>
+
+<p><strong>Summary:</strong> These extensions show a streamer's lists, timers and current song. They do <strong>not</strong> request your Twitch identity (no identity linking), use <strong>no tracking, no analytics and no ads</strong>, and never sell data.</p>
+
+<h2>If you are a viewer</h2>
+<ul>
+<li>Twitch gives every extension a random, anonymous opaque ID. We do not store it and do not ask for your name.</li>
+<li>If you use Bits in the panel, Twitch shares your display name and the Bits amount with the extension. The name is shown briefly as an event (e.g. "+1 min · Name") in the panel and in the streamer's dashboard.</li>
+<li>If you follow, subscribe or cheer, your display name and Twitch user ID may be sent by Twitch EventSub to our server and shown briefly in the panel. We do not store them on the server.</li>
+<li>The panel stores only which list or tab you last viewed in your browser's local storage. It stays on your device.</li>
+<li>Song cover images are loaded directly from Last.fm's image server (Fastly), which receives your IP address.</li>
+</ul>
+
+<h2>If you are the streamer (configuration)</h2>
+<ul>
+<li><strong>Lists, timers, designs and settings</strong> are stored by Twitch in the Extension Configuration Service and are visible to viewers of your panel; that is how the panel works.</li>
+<li><strong>Last.fm or ListenBrainz user name</strong> (KnoxxCurrentSong/KnoxxLists+): stored in the configuration. Our server uses it to ask Last.fm or ListenBrainz for the song currently playing.</li>
+<li><strong>Steam API key</strong> (optional, KnoxxLists+ only): sent to our server and stored for your channel so achievement lists are complete. It is never shown again (only the last 4 characters) and can be deleted in the dashboard at any time.</li>
+<li><strong>Discord button</strong> (optional): you enter an invite link or connect your Discord server. When connecting, our Discord bot creates a permanent invite for your server. The result is kept on our server for at most 10 minutes until your dashboard picks it up.</li>
+<li><strong>Game search and achievements</strong>: search terms are sent through our server to IGDB (Twitch) and Steam.</li>
+<li><strong>OBS view</strong>: the URL contains your channel ID; our server uses it to read your public extension configuration from Twitch.</li>
+</ul>
+
+<h2>Our server</h2>
+<p>A Cloudflare Worker (<code>knoxx-events.knoxxapps.workers.dev</code>) forwards Twitch events and queries the services above. Cloudflare technically processes your IP address and request data (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>). We do not analyse this data or build profiles.</p>
+
+<h2>Third-party services</h2>
+<p>Their own privacy policies apply: Twitch (<a href="https://www.twitch.tv/p/legal/privacy-notice/">Privacy Notice</a>), Last.fm, ListenBrainz (MetaBrainz), Steam (Valve), Discord, IGDB.</p>
+
+<h2>Legal basis, retention, deletion</h2>
+<ul>
+<li>We process data only to make the extension work (Art. 6(1)(b) and (f) GDPR).</li>
+<li>Streamers: uninstalling the extension or deleting lists removes the configuration at Twitch. Delete your Steam key in the dashboard or contact us.</li>
+<li>You have the right to access, rectification, erasure, restriction, objection and to lodge a complaint with a data protection authority. Contact <a href="mailto:arcknoxx@gmail.com">arcknoxx@gmail.com</a>.</li>
+<li>The extensions are not directed at children under 13 (Twitch's minimum age).</li>
+</ul>
+<p>Terms of use: <a href="twitch-nutzungsbedingungen.html">twitch-nutzungsbedingungen.html</a></p>
+</body>
+</html>
